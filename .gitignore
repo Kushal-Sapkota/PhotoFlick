@@ -1,0 +1,97 @@
+# ============================================
+# PhotoFlick Django Project - .gitignore
+# ============================================
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===== Virtual Environments =====
+venv/
+yenv/
+.env/
+.venv/
+flickenv/
+.flickenv/
+env/
+ENV/
+
+# ===== Django =====
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media/images/
+/static/
+staticfiles/
+local_settings.py
+
+# ===== IDEs and Editors =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===== OS Files =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== Setup Scripts (Not needed in repo) =====
+setup.bat
+setup.ps1
+
+# ===== Gesture App Specific =====
+# Keep structure but ignore generated files
+gesture_app/saved/
+gesture_app/images/demo_placeholder.png
+gesture_app/dataset/*.csv
+gesture_app/models/*.pkl
+gesture_app/models/*.joblib
+gesture_app/models/labels_inv.json
+
+# Keep these empty directories with .gitkeep
+!gesture_app/dataset/.gitkeep
+!gesture_app/models/.gitkeep
+!gesture_app/saved/.gitkeep
+
+# ===== User uploaded content =====
+media/images/*
+!media/images/.gitkeep
+
+# ===== Testing =====
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ===== Documentation =====
+# README.md - KEEP
+# TESTING_GUIDE.md - KEEP
+# QUICKSTART.md - KEEP
+PROJECT_DOCUMENTATION.txt
+
+# ===== Sensitive Data =====
+.env
+*.key
+*.pem
+*.cert
+secrets.json
